@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NLP Challenge 🕵️‍♂️</title>
+    <link rel="stylesheet" href="Preprocess_style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>NLP Detective Challenge</h1>
+    <p>Apply your skills to the sentence below:</p>
+    <div class="target-card">
+        <h2 id="target">"Loading challenge..."</h2>
+    </div>
+
+    <div class="step">
+        <h3>Task 1: Lowercase</h3>
+        <input type="text" id="input-lower" placeholder="Type here...">
+        <button onclick="checkAnswer('lower')">Verify</button>
+        <p id="feedback-lower"></p>
+    </div>
+
+    <div class="step">
+        <h3>Task 2: Remove Punctuation</h3>
+        <input type="text" id="input-punct" placeholder="Type without '!' ...">
+        <button onclick="checkAnswer('punct')">Verify</button>
+        <p id="feedback-punct"></p>
+    </div>
+
+    <div class="step">
+        <h3>Task 3: Tokenization</h3>
+        <input type="text" id="input-tokens" placeholder="the, cats, are, jumping">
+        <button onclick="checkAnswer('tokens')">Verify</button>
+        <p id="feedback-tokens"></p>
+    </div>
+
+    <div class="step">
+        <h3>Task 4: Remove Stop Words (the, are)</h3>
+        <input type="text" id="input-stop" placeholder="Final words only...">
+        <button onclick="checkAnswer('stop')">Verify</button>
+        <p id="feedback-stop"></p>
+    </div>
+
+    <div class="navigation">
+    <button onclick="window.location.href='Main_preprocess.html'" class="btn-next btn-back">⬅ Back to Lab</button>
+    <button onclick="nextQuestion()" class="btn-next">Next Question ➡️</button>
+</div>
+
+    <div id="popper-container"></div>
+</div>
+    <script src="quiz.js"></script>
+</body>
+</html>

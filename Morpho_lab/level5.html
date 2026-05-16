@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Morphology Lab | Level 5 - Disambiguation</title>
+    <link rel="stylesheet" href="style5.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div id="instructionOverlay" class="overlay">
+        <div class="instruction-card">
+            <div class="badge">FINAL MISSION BRIEFING</div>
+            <h2>🧩 LEVEL 05: DISAMBIGUATION</h2>
+            <p>Master linguist, some words are <b>Morphologically Ambiguous</b> (Homonyms). They look identical but change their category based on context.</p>
+            <ul class="rules-list">
+                ✅ Correct Identity: <b>+10 Points</b><br>
+                ❌ Category Error: <b>-5 Points</b><br>
+                🎯 Goal: Use surrounding words as "cues" to resolve the ambiguity.
+            </ul>
+            <button class="primary-btn" onclick="startLevel()">START FINAL DECODING</button>
+        </div>
+    </div>
+
+    <div class="app-container">
+        <header class="top-nav">
+            <div class="lab-id">MORPHOLOGY_LAB // 05</div>
+            <div class="progress-container">
+                <div class="progress-bar-bg">
+                    <div id="progress-fill" class="progress-bar-fill"></div>
+                </div>
+                <span id="prog-text">1 of 10</span>
+            </div>
+            <div class="score-display">SCORE: <span id="score">0</span></div>
+        </header>
+
+        <div class="task-card">
+            <div class="badge">NEURAL_DECIPHER_ACTIVE</div>
+            <h1 class="main-title">Resolve Morphological Ambiguity</h1>
+            <p class="sub-text">Identify the Part-of-Speech (POS) for the highlighted token.</p>
+
+            <div class="sentence-box" id="sentence-box">
+                <p id="sentence-display"></p>
+            </div>
+
+            <div id="options-grid" class="options-grid"></div>
+            <div id="feedback-anchor"></div>
+
+            <div class="footer-actions">
+                <button id="next-btn" class="next-btn hidden" onclick="nextQuestion()">RESOLVE NEXT AMBIGUITY →</button>
+                <button id="prevBtn" class="prevBtn" style="display:none;" onclick="prevQuestion()">← PREVIOUS</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script5.js"></script>
+</body>
+</html>

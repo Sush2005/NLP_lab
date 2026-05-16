@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Morphology Scanner: Level 2 - Temporal Classifier</title>
+    <link rel="stylesheet" href="style2.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div id="instructionOverlay" class="overlay">
+        <div class="instruction-card">
+            <h2>⏳ MISSION: TEMPORAL_SYNC</h2>
+            <p>Welcome, Chrono-Linguist. Your task is to extract temporal markers (Suffixes) and classify their Tense.</p>
+            <ul style="text-align: left; display: inline-block; line-height: 1.8;">
+                <li>✅ Correct Classification: <b>+10 Points</b></li>
+                <li>❌ Wrong Choice: <b>-5 Points</b></li>
+                <li>🎯 Two-Step Process: First **CUT**, then **CLASSIFY**.</li>
+            </ul>
+            <br>
+            <button onclick="startLevel()">INITIALIZE TEMPORAL SCAN</button>
+        </div>
+    </div>
+
+    <div class="area"><ul class="circles"><li></li><li></li><li></li><li></li><li></li></ul></div>
+
+    <div class="lab-container">
+        <div class="stats-bar">
+            <div>SCORE: <span id="score">0</span></div>
+            <div>TIMELINE: <span id="prog">1/10</span></div>
+        </div>
+
+        <div class="scanner-header">
+            <h2>LEVEL 02: TEMPORAL_CLASSIFIER</h2>
+            <p id="hint">Locate the morphological boundary to unlock tense selection.</p>
+        </div>
+        
+        <div class="word-display" id="wordBox"></div>
+
+        <div id="resultArea"></div>
+        <div id="choiceArea" class="choice-container" style="display:none;">
+            <p>SELECT DETECTED TENSE FEATURE:</p>
+            <div class="button-group">
+                <button class="tense-btn" onclick="classify('Past')">PAST</button>
+                <button class="tense-btn" onclick="classify('Present')">PRESENT</button>
+                <button class="tense-btn" onclick="classify('Future')">FUTURE</button>
+            </div>
+        </div>
+        
+        <button id="nextBtn" style="display:none;" onclick="nextQuestion()">STABILIZE & CONTINUE</button>
+        <button id="prevBtn" style="display:none;" onclick="prevQuestion()">← MOVE BACKWARD</button>
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+</html>

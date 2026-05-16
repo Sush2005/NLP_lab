@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Morphology Scanner: Level 1</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<div id="instructionOverlay" class="overlay">
+    <div class="instruction-card">
+        <h2>🔍 MISSION: MULTI-MORPH_SCAN</h2>
+        <p>Welcome, Detective. Your first task is to isolate the <b>Root</b> from its <b>Plural Suffix</b>.</p></p>
+        <ul style="text-align: left; display: inline-block; line-height: 1.8;">
+            <li>✅ Find ALL boundaries to earn <b>10 Points</b>.</li>
+            <li>❌ Click a wrong spot and lose <b>5 Points</b>.</li>
+            <li>🎯 Watch the letters turn yellow when you find a junction!</li>
+        </ul>
+        <br>
+        <button onclick="startLevel()">INITIALIZE SCANNER</button>
+    </div>
+</div>
+
+<div class="lab-container">
+    <div class="stats-bar">
+        <div>SCORE: <span id="score">0</span></div>
+        <div>SAMPLE: <span id="prog">1/10</span></div>
+    </div>
+
+    <div class="scanner-header">
+        <h2>LEVEL 01: MORPHOLOGICAL_EXTRACTION</h2>
+    </div>
+    
+    <div class="word-display" id="wordBox"></div>
+
+    <div id="resultArea"></div>
+    
+    <button id="nextBtn" style="display:none;" onclick="nextQuestion()">STABILIZE & CONTINUE</button>
+    <button id="prevBtn" style="display:none;" onclick="prevQuestion()">← GO BACK</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Morphology Lab | Level 4 - Feature Mapping</title>
+    <link rel="stylesheet" href="style4.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div id="instructionOverlay" class="overlay">
+        <div class="instruction-card">
+            <div class="badge">MISSION BRIEFING</div>
+            <h2>🧠 LEVEL 04: FEATURE MAPPING</h2>
+            <p>Welcome, Analyst. LLMs learn to map words based on <b>Agreement</b> (Gender, Number, and Person).</p>
+            <ul class="rules-list">
+                ✅ Correct Match: <b>+10 Points</b><br>
+                ❌ Feature Mismatch: <b>-5 Points</b><br>
+                🎯 Goal: Fill the gap based on surrounding linguistic cues.
+            </ul>
+            <button class="primary-btn" onclick="startLevel()">INITIALIZE MAPPING</button>
+        </div>
+    </div>
+
+    <div class="app-container">
+        <header class="top-nav">
+            <div class="lab-id">MORPHOLOGY_LAB // 04</div>
+            <div class="progress-container">
+                <div class="progress-bar-bg">
+                    <div id="progress-fill" class="progress-bar-fill"></div>
+                </div>
+                <span id="prog-text">1 of 10</span>
+            </div>
+            <div class="score-display">SCORE: <span id="score">0</span></div>
+        </header>
+
+        <div class="task-card">
+            <div class="badge">HYBRID_SYNC_MODE</div>
+            <h1 class="main-title">Map the Morphological Context</h1>
+            <p class="sub-text">Analyze the cues (before and after) and stabilize the sequence.</p>
+
+            <div class="sentence-box" id="sentence-box">
+                </div>
+
+            <div id="options-grid" class="options-grid"></div>
+            <div id="feedback-anchor"></div>
+
+            <div class="footer-actions">
+                <button id="next-btn" class="next-btn hidden" onclick="nextQuestion()">STABILIZE NEXT NODE →</button>
+                <button id="prevBtn" class="prevBtn" style="display:none;" onclick="prevQuestion()">← PREVIOUS NODE</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script4.js"></script>
+</body>
+</html>

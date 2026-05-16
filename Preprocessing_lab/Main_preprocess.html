@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NLP Preprocessing Lab</title>
+    <link rel="stylesheet" href="Preprocess_style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Text Preprocessing Lab 🧪</h1>
+        <textarea id="userInput" placeholder="Type a sentence here... e.g., The quick brown foxes are jumping!"></textarea>
+        
+        <div class="pipeline">
+            <div class="step">
+                <h3>1. Lowercase</h3>
+                <p id="step-lower" class="output">-</p>
+            </div>
+            <div class="step">
+                <h3>2. Remove Punctuation</h3>
+                <p id="step-punct" class="output">-</p>
+            </div>
+            <div class="step">
+                <h3>3. Tokenization</h3>
+                <div id="step-tokens" class="tokens-container"></div>
+            </div>
+            <div class="step">
+                <h3>4. Stop Word Removal</h3>
+                <div id="step-stop" class="tokens-container"></div>
+            </div>
+        </div>
+    </div>
+    <div class="navigation">
+    <button onclick="goToChallenge()" class="btn-next">Test Your Skills! 🚀</button>
+</div>
+
+    <script src="Preprocess_script.js"></script>
+</body>
+</html>
